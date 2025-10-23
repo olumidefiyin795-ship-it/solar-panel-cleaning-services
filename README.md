@@ -1,1 +1,3 @@
 # Solar Panel Cleaning Services
+
+Blockchain solution designed to track solar panel maintenance operations from scheduling through performance verification. Installation owners register their solar arrays with panel counts and capacity specs, then set up recurring cleaning schedules with assigned technicians. The performance monitoring captures before-and-after output measurements to quantify the efficiency gains from cleaning - this data proves ROI to clients. Water usage tracking records consumption per cleaning session with eco-ratings for sustainability reporting. Service reports document work completion with issue notes. Chose this approach because solar cleaning companies need transparent proof of value delivered to justify premium pricing over competitors.
